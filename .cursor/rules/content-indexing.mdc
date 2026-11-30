@@ -1,0 +1,29 @@
+---
+description: After content changes, regenerate SEO/index artifacts without waiting to be asked
+alwaysApply: true
+---
+
+# Content indexing checklist
+
+When adding, editing, renaming, removing, or republishing site content (blog posts, projects, main pages), finish the indexing pipeline in the same turn. Do not leave sitemap or baked page meta for a follow-up request.
+
+## Triggers
+
+- `data/blog.json` changes (new/updated/removed post, slug, date, title, excerpt, images)
+- `data/menu.json` or project static pages change in a way that affects public URLs
+- New or removed public HTML routes under `/blog/`, `/project/`, `/projects/`, or top-level pages
+
+## Required steps (same session)
+
+1. **Bake pages:** `npm run generate-blog-pages` and/or `npm run generate-project-pages` when the corresponding data or templates changed.
+2. **Sitemap:** `npm run generate-sitemap` so `sitemap.xml` lists every public URL (reads `data/blog.json` and `data/menu.json`).
+3. **Per-page meta:** Confirm the generated HTML has canonical, Open Graph/Twitter, and JSON-LD (BlogPosting or equivalent) for new/changed URLs. Cover/OG images must exist on disk before baking when the post references them.
+4. **robots.txt:** Only touch if crawl policy or sitemap location changes; it usually does not need edits for a normal post.
+
+## Commit habit
+
+If the user asked to commit/push the content change, include the regenerated `sitemap.xml` and baked HTML/meta in that same commit (or the immediate follow-up commit) unless they explicitly exclude it.
+
+## Out of scope
+
+- Draft-only files under `content_sandbox_git_ignore/` do not need sitemap or baked pages until published into `data/blog.json` (or equivalent live data).
