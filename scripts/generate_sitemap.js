@@ -78,15 +78,15 @@ function getProjectSlugs() {
     
     function extractProjects(items) {
       items.forEach(item => {
-        if (item.url && item.url.includes('project.html?item=')) {
-          const slug = item.slug;
-          if (slug) {
-            projects.push({
-              slug: slug,
-              url: `/project/${slug}/`, // Use pretty URL instead of parameterized URL
-              category: getProjectCategory(item)
-            });
-          }
+        const slug = item.slug;
+        const isLegacyProjectUrl = item.url && item.url.includes('project.html?item=');
+        const isPrettyProjectUrl = item.url && /^\/?project\/[^/?#]+\/?$/.test(item.url);
+        if (slug && (isLegacyProjectUrl || isPrettyProjectUrl)) {
+          projects.push({
+            slug: slug,
+            url: `/project/${slug}/`,
+            category: getProjectCategory(item)
+          });
         }
         if (item.submenu) {
           extractProjects(item.submenu);

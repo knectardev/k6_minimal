@@ -287,13 +287,11 @@
         // Data-driven detail images logic (multiple images, random tilt)
         document.addEventListener('DOMContentLoaded', function() {
             function currentSlug() {
+                // Prefer path on pretty URLs so ?item= cannot override /project/<slug>/.
+                const pathMatch = window.location.pathname.match(/\/project\/([^\/]+)\/?$/i);
+                if (pathMatch && pathMatch[1]) return decodeURIComponent(pathMatch[1]);
                 const urlParams = new URLSearchParams(window.location.search);
-                let slugParam = urlParams.get('item');
-                if (!slugParam) {
-                    const pathMatch = window.location.pathname.match(/\/project\/([^\/]+)\/?$/i);
-                    if (pathMatch && pathMatch[1]) slugParam = decodeURIComponent(pathMatch[1]);
-                }
-                return slugParam;
+                return urlParams.get('item');
             }
 
             function staticProjectReady(slugParam) {

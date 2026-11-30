@@ -7,13 +7,13 @@
   "designPartner": null,
   "designPartnerUrl": null,
   "projectUrl": "https://lanshin.com/",
+  "project_haiku": "Lanshin needed one shop for Chinese medicine tools, skincare, courses, and treatments. We built it on Shopify so the team can change products and pages without a developer.",
+  "project_footer_CTA": "Need a shop your staff can update, with a catalog that is more than one kind of product? Lanshin is that store.",
   "pageSummary": "<h3>The job</h3><p>Sandra Chiu's Lanshin practice sells tools, skincare, body care, internal formulas, courses, and treatments. The shop had to hold that range and still be editable by people who are not developers.</p><h3>What we built</h3><p>The site is Shopify. Staff edit pages, the homepage, products, and menus in the admin. Categories cover tools, skin, body, eyes, scalp and hair, internal wellness, sets, and the usual merchandising groups: featured, new, best sellers. A product page carries the full description, how to use it, and the related details a buyer needs before ordering. The layout is built for a phone.</p><h3>Outcomes</h3><p>Lanshin's team can publish a product, a course, and a homepage change. The catalog is browsable by what the product is for.</p>",
   "coverImage": "project_tiles/lanshin.png",
   "detailImages": [
     "project_images/lanshin_1.png",
     "project_images/lanshin_2.png",
     "project_images/lanshin_3.png"
-  ],
-  "project_haiku": "Lanshin needed one shop for Chinese medicine tools, skincare, courses, and treatments. We built it on Shopify so the team can change products and pages without a developer.",
-  "project_footer_CTA": "Need a shop your staff can update, with a catalog that is more than one kind of product? Lanshin is that store."
+  ]
 }

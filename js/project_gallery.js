@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="project-gallery-grid">
             ${selectedMedia.map(mediaFile => {
                 const projectSlug = mediaToProjectMap[mediaFile];
-                const projectUrl = projectSlug ? `project.html?item=${projectSlug}` : '#';
+                const projectUrl = projectSlug ? `/project/${encodeURIComponent(projectSlug)}/` : '#';
                 const projectTitle = projectSlug ? projectSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) : 'Project';
                 const altText = `Project ${mediaFile.replace(/\.(png|mp4)$/, '')}`;
                 return `
@@ -269,7 +269,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 // Update the gallery grid
                 galleryGrid.innerHTML = newSelectedMedia.map(mediaFile => {
                     const projectSlug = mediaToProjectMap[mediaFile];
-                    const projectUrl = projectSlug ? `project.html?item=${projectSlug}` : '#';
+                    const projectUrl = projectSlug ? `/project/${encodeURIComponent(projectSlug)}/` : '#';
                     const projectTitle = projectSlug ? projectSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) : 'Project';
                     const altText = `Project ${mediaFile.replace(/\.(png|mp4)$/, '')}`;
                     return `

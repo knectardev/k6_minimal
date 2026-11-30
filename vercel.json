@@ -533,7 +533,7 @@
     },
     {
       "source": "/portfolio/design-refresh-glenmede-trust-company/",
-      "destination": "/project.html?item=glenmede-trust",
+      "destination": "/projects.html",
       "permanent": true
     },
     {
