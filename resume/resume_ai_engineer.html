@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chris Amato - AI Engineer &amp; Technical Architect</title>
+    <meta name="description" content="Resume for Chris Amato: AI engineer and technical architect. LLM-native development, agentic workflows, and 25 years of enterprise web delivery.">
+    <!-- Draft: keep out of search until reviewed. Switch to "index, follow" and add to scripts/generate_sitemap.js when this goes live. -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://www.knectar.com/resume/resume_ai_engineer.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.knectar.com/resume/resume_ai_engineer.html">
+    <meta property="og:title" content="Chris Amato - AI Engineer &amp; Technical Architect">
+    <meta property="og:description" content="LLM-native development, agentic workflows, and 25 years of enterprise web delivery.">
+    <meta property="og:image" content="https://www.knectar.com/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:site_name" content="Knectar">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.knectar.com/resume/resume_ai_engineer.html">
+    <meta property="twitter:title" content="Chris Amato - AI Engineer &amp; Technical Architect">
+    <meta property="twitter:description" content="LLM-native development, agentic workflows, and 25 years of enterprise web delivery.">
+    <meta property="twitter:image" content="https://www.knectar.com/assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+    <link rel="shortcut icon" type="image/x-icon" href="/assets/logo.ico">
+    <link rel="apple-touch-icon" href="/assets/logo.svg">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Benne&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Spectral:wght@200;300;400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap');
+
+        /* CSS Custom Properties matching main website */
+        :root {
+            --color-primary: #FF0000;
+            --color-text-primary: #000000;
+            --color-text-secondary: #1b1b1b;
+            --color-text-muted: #999;
+            --color-background: #fff;
+            --color-border: #eee;
+            --color-sidebar: #616161;
+            --color-sidebar-text: #ffffff;
+            --color-sidebar-muted: #ddd;
+            
+            --font-primary: 'Rubik', sans-serif; /* Using Rubik as primary font - can be changed to 'Karla' if preferred */
+            --font-serif: 'Benne', serif;
+            --font-playful: 'Fredoka', sans-serif;
+            --font-elegant: 'Spectral', serif;
+            --font-rubik: 'Rubik', sans-serif; /* Alternative reference for Rubik font */
+            
+            --line-height-body: 1.6;
+            --line-height-heading: 1.2;
+            --spacing-sm: 10px;
+            --spacing-md: 12px;
+            --spacing-lg: 20px;
+            --spacing-xl: 30px;
+            --spacing-xxl: 40px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            line-height: var(--line-height-body);
+            color: var(--color-text-primary);
+            background-color: #f1f1f1;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 20px auto;
+            background: transparent;
+            position: relative;
+        }
+        
+        .row {
+            display: flex;
+            min-height: calc(100vh - 40px);
+        }
+        
+        /* Fixed Sidebar with drop shadow */
+        .sidebar {
+            width: 350px;
+            background: #f5f5f5;
+            color: var(--color-sidebar);
+            padding: 0;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+            z-index: 100;
+            box-shadow: 4px 0 15px rgba(0,0,0,0.15);
+        }
+        
+                 .avatar {
+             position: relative;
+             margin-bottom: var(--spacing-lg);
+             background: white;
+             border-radius: 4px 4px 0 0; /* Rounded top corners to match main content */
+             overflow: hidden;
+             height: 400px; /* Increased height for the avatar container */
+         }
+        
+                 .avatar img {
+             width: 100%;
+             height: 100%;
+             border-radius: 0; /* Square profile photo */
+             object-fit: cover;
+             border: none;
+             margin-bottom: 0;
+             filter: grayscale(100%); /* Black and white filter */
+             transition: filter 0.3s ease; /* Smooth transition for hover effect */
+         }
+        
+        .avatar img:hover {
+            filter: grayscale(0%); /* Full color on hover */
+        }
+        
+        .avatar h2 {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            font-family: var(--font-primary);
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #000000;
+            margin: 0;
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+        }
+        
+        .avatar-content {
+            padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-lg);
+        }
+        
+        .avatar p {
+            color: #666;
+            font-size: 1.1em;
+            margin-bottom: var(--spacing-lg);
+            font-family: var(--font-primary);
+        }
+        
+        .contact-info {
+            margin-bottom: var(--spacing-xl);
+            padding: 0 var(--spacing-lg);
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 4px;
+            font-size: 0.9em;
+            font-family: var(--font-primary);
+            color: var(--color-sidebar);
+            line-height: 1.2;
+        }
+        
+        .contact-item i {
+            margin-right: var(--spacing-sm);
+            width: 20px;
+            text-align: center;
+            color: #666;
+        }
+        
+        .contact-label {
+            font-weight: 600;
+            color: #666;
+            margin-bottom: var(--spacing-sm);
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .skills-section {
+            margin-bottom: var(--spacing-xl);
+            padding: 0 var(--spacing-lg);
+        }
+        
+        .skills-section h3 {
+            font-family: var(--font-serif);
+            font-size: 1.2em;
+            margin-bottom: var(--spacing-md);
+            font-weight: 400;
+            color: var(--color-sidebar);
+        }
+        
+        .nav-item {
+            margin-bottom: 14px;
+        }
+        
+        .nav-link {
+            font-size: 0.9em;
+            font-family: var(--font-primary);
+            color: var(--color-sidebar);
+            text-decoration: none;
+            display: block;
+            padding: 0;
+            line-height: 1.2;
+            transition: color 0.3s ease;
+            border-left: 3px solid transparent;
+            padding-left: 8px;
+        }
+        
+        .nav-link:hover {
+            color: var(--color-primary);
+            border-left-color: var(--color-primary);
+        }
+        
+                 .nav-link-active {
+             color: var(--color-primary);
+             border-left-color: var(--color-primary);
+         }
+         
+         /* Link styling */
+         a {
+             color: var(--color-primary);
+             text-decoration: none;
+             transition: color 0.3s ease;
+         }
+         
+         a:hover {
+             color: #cc0000;
+             text-decoration: underline;
+         }
+        
+        .languages-section {
+            padding: 0 var(--spacing-lg);
+        }
+        
+        .languages-section h3 {
+            font-family: var(--font-serif);
+            font-size: 1.2em;
+            margin-bottom: var(--spacing-md);
+            font-weight: 400;
+            color: var(--color-sidebar);
+        }
+        
+        .language-item {
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            font-family: var(--font-primary);
+            color: var(--color-sidebar);
+            padding-left: 15px;
+        }
+        
+        .download-section {
+            padding: 0 var(--spacing-lg);
+            margin-top: var(--spacing-xl);
+        }
+        
+                 .download-cv-btn {
+             display: block;
+             width: 50%;
+             margin: 0 0 20px 0;
+             padding: 12px 16px;
+             background-color: white;
+             color: var(--color-text-primary);
+             text-decoration: none;
+             text-align: center;
+             border: 2px solid var(--color-primary);
+             border-radius: 6px;
+             font-family: var(--font-primary);
+             font-size: 0.9em;
+             font-weight: 500;
+             transition: all 0.3s ease;
+             cursor: pointer;
+         }
+        
+        .download-cv-btn:hover {
+            background-color: var(--color-primary);
+            color: white;
+            transform: translateY(-1px);
+            box-shadow: 0 2px 8px rgba(255, 0, 0, 0.3);
+        }
+        
+        /* Scrollable Main Content */
+        .main-content {
+            flex: 1;
+            margin-left: 370px;
+            padding: var(--spacing-xxl);
+            overflow-y: auto;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            margin-top: 0px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            max-width: 810px;
+        }
+        
+        .section {
+            margin-bottom: var(--spacing-xxl);
+        }
+        
+        .section h2 {
+            font-family: var(--font-serif);
+            font-size: 1.8em;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-lg);
+            font-weight: 400;
+            border-bottom: 2px solid var(--color-primary);
+            padding-bottom: var(--spacing-sm);
+        }
+        
+        .experience-item {
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .experience-header {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .experience-title {
+            font-family: var(--font-primary);
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: 5px;
+        }
+        
+        .experience-company {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            color: var(--color-primary);
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+        
+        .experience-date {
+            font-family: var(--font-primary);
+            font-size: 0.9em;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+        
+        .experience-description {
+            color: var(--color-text-secondary);
+            line-height: var(--line-height-body);
+            font-family: var(--font-primary);
+        }
+        
+        .project {
+            margin-bottom: 25px;
+            padding-bottom: var(--spacing-lg);
+            border-bottom: 1px solid var(--color-border);
+        }
+        
+        .project:last-child {
+            border-bottom: none;
+        }
+        
+        .project-header {
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-title {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: 5px;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: var(--spacing-md);
+            font-size: 0.85em;
+            color: var(--color-text-muted);
+            flex-wrap: wrap;
+            font-family: var(--font-primary);
+        }
+        
+        .project-meta span {
+            background: #f5f5f5;
+            padding: 3px 8px;
+            border-radius: 3px;
+        }
+        
+        .project-summary {
+            color: var(--color-text-secondary);
+            line-height: var(--line-height-body);
+            font-size: 0.95em;
+            font-family: var(--font-primary);
+        }
+        
+        .category-header {
+            font-family: var(--font-serif);
+            font-size: 1.4em;
+            color: var(--color-text-primary);
+            margin: var(--spacing-xl) 0 var(--spacing-lg) 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--color-border);
+            font-weight: 400;
+        }
+        
+        .header-info {
+            margin-bottom: var(--spacing-xl);
+            padding: var(--spacing-lg);
+            background: #f9f9f9;
+            border-radius: 6px;
+            border-left: 4px solid var(--color-primary);
+        }
+        
+        .header-name {
+            font-family: var(--font-primary);
+            font-size: 2.2em;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .header-details {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            color: var(--color-text-secondary);
+            line-height: 1.4;
+        }
+        
+        .proficiency-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-md);
+        }
+        
+        .proficiency-category {
+            background: #f9f9f9;
+            padding: var(--spacing-lg);
+            border-radius: 6px;
+            border-left: 3px solid var(--color-primary);
+        }
+        
+        .proficiency-category h4 {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .proficiency-list {
+            font-family: var(--font-primary);
+            font-size: 0.9em;
+            color: var(--color-text-secondary);
+            line-height: 1.4;
+        }
+        
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-md);
+        }
+        
+        .achievement-item {
+            background: #f9f9f9;
+            padding: var(--spacing-lg);
+            border-radius: 6px;
+            border-left: 3px solid var(--color-primary);
+        }
+        
+        .achievement-title {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .achievement-content {
+            font-family: var(--font-primary);
+            font-size: 0.9em;
+            color: var(--color-text-secondary);
+            line-height: 1.4;
+        }
+        
+        .education-item {
+            margin-bottom: var(--spacing-lg);
+            padding-bottom: var(--spacing-md);
+            border-bottom: 1px solid var(--color-border);
+        }
+        
+        .education-item:last-child {
+            border-bottom: none;
+        }
+        
+        .education-degree {
+            font-family: var(--font-primary);
+            font-size: 1.1em;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            margin-bottom: 5px;
+        }
+        
+        .education-school {
+            font-family: var(--font-primary);
+            font-size: 1em;
+            color: var(--color-primary);
+            margin-bottom: 5px;
+        }
+        
+        .education-year {
+            font-family: var(--font-primary);
+            font-size: 0.9em;
+            color: var(--color-text-muted);
+            font-style: italic;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .row {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                min-height: auto;
+                box-shadow: none;
+            }
+            
+                         .main-content {
+                 margin-left: 0;
+                 margin-right: 0;
+                 padding: var(--spacing-lg);
+             }
+            
+                         .avatar {
+                 margin-bottom: var(--spacing-lg);
+                 border-radius: 0; /* Remove rounded corners on mobile for full-width effect */
+                 height: 450px; /* Increased height for mobile */
+                 background: transparent; /* Remove white background on mobile */
+             }
+            
+                         .avatar img {
+                 width: 100%;
+                 height: 100%;
+                 object-fit: cover;
+                 max-height: none;
+                 margin: 0;
+                 padding: 0;
+             }
+            
+            .proficiency-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .achievements-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Additions for the AI engineer resume */
+        .lead {
+            font-size: 1.05em;
+        }
+
+        .practice-list,
+        .bullet-list {
+            margin: var(--spacing-sm) 0 0 1.2em;
+            color: var(--color-text-secondary);
+            font-family: var(--font-primary);
+        }
+
+        .practice-list li,
+        .bullet-list li {
+            margin-bottom: 8px;
+        }
+
+        .method-steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: var(--spacing-md) 0 var(--spacing-sm);
+            font-size: 0.85em;
+        }
+
+        .method-steps span {
+            background: #f9f9f9;
+            border-left: 3px solid var(--color-primary);
+            padding: 4px 10px;
+            border-radius: 3px;
+        }
+
+        .project-links {
+            margin-top: 6px;
+            font-size: 0.85em;
+        }
+
+        .writing-item {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .writing-title {
+            font-weight: 600;
+        }
+
+        .writing-meta {
+            font-size: 0.85em;
+            color: var(--color-text-muted);
+        }
+
+        .print-btn {
+            font-family: var(--font-primary);
+        }
+
+        .print-only {
+            display: none;
+        }
+
+        @media print {
+            body { background: #fff; }
+            .sidebar { position: static; width: 100%; height: auto; box-shadow: none; background: #fff; }
+            .sidebar, .skills-section, .download-section { display: none; }
+            .print-only { display: block; }
+            .row { display: block; min-height: 0; }
+            .container { margin: 0; max-width: none; }
+            .main-content { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+            .section { break-inside: auto; margin-bottom: 24px; }
+            .project, .achievement-item, .proficiency-category { break-inside: avoid; }
+            a { color: #000; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <!-- Fixed Sidebar -->
+            <div class="sidebar">
+                <div class="avatar">
+                    <img src="/about/chris_amato.jpg" alt="Chris Amato">
+                    <h2>Chris Amato</h2>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span><strong>AI Engineer &amp; Technical Architect</strong></span>
+                    </div>
+                    <div class="contact-item">
+                        <span>Northampton, MA, USA</span>
+                    </div>
+                    <div class="contact-item">
+                        <a href="mailto:chris.amato@knectar.com">chris.amato@knectar.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <a href="https://www.knectar.com/" target="_blank">www.knectar.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span>917.750.9954</span>
+                    </div>
+                    <div class="contact-item">
+                        <a href="https://github.com/knectardev" target="_blank">github.com/knectardev</a>
+                    </div>
+                    <div class="contact-item">
+                        <a href="https://www.linkedin.com/in/chris-amato" target="_blank" aria-label="LinkedIn">
+                            <svg fill="#FF0000" height="13px" width="13px" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 310" style="margin-right: 8px; vertical-align: middle;">
+                                <g>
+                                    <path d="M72.16,99.73H9.927c-2.762,0-5,2.239-5,5v199.928c0,2.762,2.238,5,5,5H72.16c2.762,0,5-2.238,5-5V104.73 C77.16,101.969,74.922,99.73,72.16,99.73z"/>
+                                    <path d="M41.066,0.341C18.422,0.341,0,18.743,0,41.362C0,63.991,18.422,82.4,41.066,82.4 c22.626,0,41.033-18.41,41.033-41.038C82.1,18.743,63.692,0.341,41.066,0.341z"/>
+                                    <path d="M230.454,94.761c-24.995,0-43.472,10.745-54.679,22.954V104.73c0-2.761-2.238-5-5-5h-59.599 c-2.762,0-5,2.239-5,5v199.928c0,2.762,2.238,5,5,5h62.097c2.762,0,5-2.238,5-5v-98.918c0-33.333,9.054-46.319,32.29-46.319 c25.306,0,27.317,20.818,27.317,48.034v97.204c0,2.762,2.238,5,5,5H305c2.762,0,5-2.238,5-5V194.995 C310,145.43,300.549,94.761,230.454,94.761z"/>
+                                </g>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <div class="nav-item"><a href="#summary" class="nav-link nav-link-active">Summary</a></div>
+                    <div class="nav-item"><a href="#ai-practice" class="nav-link">AI Engineering Practice</a></div>
+                    <div class="nav-item"><a href="#projects" class="nav-link">Selected AI-Built Projects</a></div>
+                    <div class="nav-item"><a href="#writing" class="nav-link">Writing on AI</a></div>
+                    <div class="nav-item"><a href="#professional-experience" class="nav-link">Professional Experience</a></div>
+                    <div class="nav-item"><a href="#technical-proficiencies" class="nav-link">Technical Proficiencies</a></div>
+                    <div class="nav-item"><a href="#education" class="nav-link">Education</a></div>
+                </div>
+
+                <div class="download-section">
+                    <a href="#" class="download-cv-btn print-btn" onclick="window.print(); return false;">Print / Save PDF</a>
+                </div>
+            </div>
+
+            <!-- Scrollable Main Content -->
+            <div class="main-content">
+                <!-- Shown only when printing (the sidebar photo and name are hidden in print) -->
+                <div class="header-info print-only">
+                    <div class="header-name">Chris Amato</div>
+                    <div class="header-details">AI Engineer &amp; Technical Architect · Northampton, MA · chris.amato@knectar.com · 917.750.9954 · knectar.com · github.com/knectardev</div>
+                </div>
+
+                <!-- Summary -->
+                <div class="section" id="summary">
+                    <h2>Summary</h2>
+                    <div class="experience-description lead">
+                        <p>Hands-on builder who has spent the last three years developing software primarily through AI agents (Claude Code, Cursor, Claude, ChatGPT, Gemini). I take complex applications from idea to working product with a disciplined process: written specs and execution plans, architecture review across several models, agent-driven implementation, repeated refactoring, and documentation.</p>
+                        <p>Twenty-five years of enterprise web delivery for L'Oréal, Jack Daniel's, AB InBev, Carnegie Mellon, and Yale let me pair AI speed with the judgment that production work needs: architecture, security, accessibility, content governance, and client expectations.</p>
+                    </div>
+                </div>
+
+                <!-- AI Engineering Practice -->
+                <div class="section" id="ai-practice">
+                    <h2>AI Engineering Practice</h2>
+                    <div class="achievements-grid">
+                        <div class="achievement-item">
+                            <div class="achievement-title">Volume</div>
+                            <div class="achievement-content">110+ software projects and prototypes, 86 GitHub repositories, and 1,500+ logged AI development sessions and threads (2024–2026).</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-title">Multi-model, multi-agent</div>
+                            <div class="achievement-content">Run Claude, GPT, and Gemini agents side by side for research, design review, and consensus; use disagreement between models as a review signal.</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-title">Client-facing prototypes</div>
+                            <div class="achievement-content">Turn client requirements into working, demonstrable prototypes in days, then harden the parts that need to reach production.</div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-title">Own tooling</div>
+                            <div class="achievement-content">Build tools to manage AI-scale output, including a catalog that files every AI conversation against the project it belongs to.</div>
+                        </div>
+                    </div>
+                    <div class="experience-description" style="margin-top: var(--spacing-lg);">
+                        <strong>Method</strong>
+                        <div class="method-steps">
+                            <span>1. Spec</span>
+                            <span>2. Execution plan</span>
+                            <span>3. Cross-model architecture review</span>
+                            <span>4. Agent implementation</span>
+                            <span>5. Tests &amp; refactoring</span>
+                            <span>6. Documentation &amp; post-review</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selected Projects -->
+                <div class="section" id="projects">
+                    <h2>Selected AI-Built Projects (2024–Present)</h2>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Lendl: Privacy-First Community Lending Platform</div>
+                            <div class="project-meta">
+                                <span>Node.js / TypeScript</span>
+                                <span>PostgreSQL + Prisma</span>
+                                <span>WebAuthn Passkeys</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Self-hostable web app for neighborhoods to share tools and household items, built for 50–200 members per instance. Passkey sign-in, borrowing workflow from request to return, in-platform messaging, Web Push notifications, and end-to-end tests. 300+ commits, with full API, security, admin, and user documentation.
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Order-Flow Analytics Dashboard</div>
+                            <div class="project-meta">
+                                <span>Python Data Pipeline</span>
+                                <span>Databento</span>
+                                <span>JavaScript Visualization</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Python pipeline decodes Databento tick data for ES futures; the browser dashboard shows volume profile, anchored VWAP, aggressor delta, sweeps, absorption, and a probabilistic 5×5 market-regime matrix.
+                        </div>
+                        <div class="project-links"><a href="https://github.com/knectardev/order_flow" target="_blank">github.com/knectardev/order_flow</a></div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Quantitative Research Tools</div>
+                            <div class="project-meta">
+                                <span>QuantConnect / LEAN</span>
+                                <span>FastAPI + React</span>
+                                <span>SQLite</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Multi-strategy QuantConnect backtesting workspace with shared libraries and deploy tooling; a SPY pattern analyzer (FastAPI, SQLite cache, Alpaca 1-minute bars, React UI); and a portfolio-allocation backtester on the Composer API.
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Music AI Tools</div>
+                            <div class="project-meta">
+                                <span>Python</span>
+                                <span>MIDI / MusicXML</span>
+                                <span>FFmpeg, yt-dlp</span>
+                                <span>Web Audio</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Piano audio to MIDI and MusicXML transcription; handwritten score recognition that flags uncertain notes for review instead of guessing; a YouTube notation-frame extractor; and a MIDI-to-Strudel live-coding interface.
+                        </div>
+                        <div class="project-links"><a href="https://github.com/knectardev/yt_transcriber" target="_blank">github.com/knectardev/yt_transcriber</a></div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Portfolio Librarian: AI Activity Catalog</div>
+                            <div class="project-meta">
+                                <span>Node.js / TypeScript</span>
+                                <span>SQLite</span>
+                                <span>Datasette</span>
+                                <span>Semantic Clustering</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Personal tooling that brings in about 7,700 AI conversations from five providers (Claude, ChatGPT, Gemini, Cursor, Claude Code), links them to local folders and repositories, groups them by topic, and shows them in a Datasette dashboard, with privacy rules for what is stored.
+                        </div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Client Prototypes: Carnegie Mellon University</div>
+                            <div class="project-meta">
+                                <span>Drupal 11</span>
+                                <span>Content Moderation</span>
+                                <span>Content Migration</span>
+                            </div>
+                        </div>
+                        <div class="project-summary">
+                            Editorial-workflow demo showing contributor, reviewer, and publisher roles, a publication queue, forward revisions, and approval states; plus a news-content importer used to plan a content migration.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Writing -->
+                <div class="section" id="writing">
+                    <h2>Writing on AI</h2>
+                    <div class="writing-item">
+                        <div class="writing-title"><a href="/blog/waterfall-at-the-speed-of-ai/">Waterfall at the Speed of AI</a></div>
+                        <div class="writing-meta">November 2026 · How AI speeds up software delivery, and how it can revive old process mistakes.</div>
+                    </div>
+                    <div class="writing-item">
+                        <div class="writing-title"><a href="/blog/subtle-punctuation-and-llms/">Subtle Punctuation Matters When You Talk to LLMs</a></div>
+                        <div class="writing-meta">November 2026 · How small signals in a prompt shift model behavior.</div>
+                    </div>
+                    <div class="writing-item">
+                        <div class="writing-title"><a href="/blog/why-drupal-ai/">Why Drupal, If an LLM Can Build the Site?</a></div>
+                        <div class="writing-meta">September 2026 · Where generated apps stop and content governance begins.</div>
+                    </div>
+                    <div class="writing-item">
+                        <div class="writing-title"><a href="/blog/ai-with-production-access/">The Risk Isn't AI Code. It's AI in Production.</a></div>
+                        <div class="writing-meta">September 2026 · Safeguards for AI agents that can reach production systems.</div>
+                    </div>
+                </div>
+
+                <!-- Professional Experience -->
+                <div class="section" id="professional-experience">
+                    <h2>Professional Experience</h2>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-title">Founder, CEO &amp; Principal Engineer</div>
+                            <div class="experience-company">Knectar Design, Northampton, MA</div>
+                            <div class="experience-date">2005 – Present</div>
+                        </div>
+                        <div class="experience-description">
+                            <ul class="bullet-list">
+                                <li><strong>2023–present:</strong> Moved the consultancy to AI-native delivery. I now build client prototypes and production features myself with AI agents, work that used to need a full team.</li>
+                                <li>Primary technical and product partner for Fortune 500 brands and agencies (Arnold Worldwide, DraftFCB), from C-level strategy through architecture, build, and launch.</li>
+                                <li>Negotiated multi-year, seven-figure contracts; recruited and led engineering and design teams of 15+.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3 class="category-header">Selected Enterprise Work</h3>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Carnegie Mellon University: Distributed CMS Platform</div>
+                            <div class="project-meta"><span>Drupal</span><span>Component Architecture</span><span>WCAG 2.1 AA</span></div>
+                        </div>
+                        <div class="project-summary">Redesign of CMU's flagship site and a distributed CMS serving 50+ departments, with 50+ reusable components on Drupal, GitLab, and Pantheon. Cut new-site development time by 90%.</div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">AB InBev: B2B Ordering Portal</div>
+                            <div class="project-meta"><span>Magento Enterprise</span><span>Mulesoft / SAP</span><span>SSO</span></div>
+                        </div>
+                        <div class="project-summary">Multilingual, multi-brand ordering portal for Latin American wholesale distribution, with Docker, custom API adapters, real-time Mulesoft integration to SAP, DAM, and PIM, and enterprise SSO.</div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Yale Center for British Art: Website and Collections</div>
+                            <div class="project-meta"><span>Drupal 10/11</span><span>Apache Solr</span><span>Headless</span></div>
+                        </div>
+                        <div class="project-summary">Drupal 10 museum site plus a headless Drupal 11 collections search on Solr covering 40,000+ items, with a custom Solr module contributed to the Drupal community.</div>
+                    </div>
+
+                    <div class="project">
+                        <div class="project-header">
+                            <div class="project-title">Jack Daniel's, L'Oréal Paris, SmartLabs</div>
+                            <div class="project-meta"><span>Global Brand</span><span>iOS API</span><span>Multi-tenant</span></div>
+                        </div>
+                        <div class="project-summary">Jack Daniel's global multi-market brand ecosystem (with Arnold Worldwide); the API and analytics behind L'Oréal Paris's invite-only Beauté Concierge iOS app; and a multi-tenant member and compliance platform for SmartLabs.</div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-header">
+                            <div class="experience-title">Product &amp; Technology Advisor</div>
+                            <div class="experience-company">SaaS &amp; Tech Startups</div>
+                        </div>
+                        <div class="experience-description">
+                            Architecture, MVP definition, prototyping, and go-to-market for Buzztala, Dragonfly, Carv.io, and Glassica.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Proficiencies -->
+                <div class="section" id="technical-proficiencies">
+                    <h2>Technical Proficiencies</h2>
+                    <div class="proficiency-grid">
+                        <div class="proficiency-category">
+                            <h4>AI Development</h4>
+                            <div class="proficiency-list">Claude Code, Cursor agents, Claude, ChatGPT, Gemini, Google AI Studio, Lovable; prompt and context engineering, spec-driven development, cross-model review, multi-agent orchestration</div>
+                        </div>
+                        <div class="proficiency-category">
+                            <h4>Languages</h4>
+                            <div class="proficiency-list">TypeScript / JavaScript, Python, PHP, SQL, HTML / CSS</div>
+                        </div>
+                        <div class="proficiency-category">
+                            <h4>Frameworks</h4>
+                            <div class="proficiency-list">Node.js, React / Vite, FastAPI, Flask, Django, Drupal 10/11, Ruby on Rails, Prisma</div>
+                        </div>
+                        <div class="proficiency-category">
+                            <h4>Data</h4>
+                            <div class="proficiency-list">PostgreSQL, SQLite, Apache Solr, Datasette, market-data APIs (Databento, Alpaca, QuantConnect)</div>
+                        </div>
+                        <div class="proficiency-category">
+                            <h4>Infrastructure &amp; DevOps</h4>
+                            <div class="proficiency-list">Docker, AWS, Google Cloud, Pantheon, Vercel, GitHub / GitLab, CI/CD</div>
+                        </div>
+                        <div class="proficiency-category">
+                            <h4>Product &amp; Delivery</h4>
+                            <div class="proficiency-list">Roadmapping, C-level stakeholder work, accessibility (WCAG), Jira, Teamwork, Figma, Axure</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="section" id="education">
+                    <h2>Education</h2>
+                    <div class="education-item">
+                        <div class="education-degree">Certificate, .NET Programming &amp; Software Architecture</div>
+                        <div class="education-school"><a href="https://www.baruch.cuny.edu/" target="_blank">Baruch College, NY</a></div>
+                        <div class="education-year">2001</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-degree">M.S., Geology</div>
+                        <div class="education-school"><a href="https://bloomington.iu.edu/" target="_blank">Indiana University</a></div>
+                        <div class="education-year">1996</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-degree">B.S., Geology</div>
+                        <div class="education-school"><a href="https://www.qc.cuny.edu/" target="_blank">Queens College, NY</a></div>
+                        <div class="education-year">1993</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for the sidebar navigation
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                navLinks.forEach(l => l.classList.remove('nav-link-active'));
+                this.classList.add('nav-link-active');
+
+                const targetElement = document.getElementById(this.getAttribute('href').substring(1));
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
